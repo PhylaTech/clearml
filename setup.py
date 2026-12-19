@@ -110,7 +110,8 @@ setup(
             'clearml-data = clearml.cli.data.__main__:main',
             'clearml-task = clearml.cli.task.__main__:main',
             'clearml-param-search = clearml.cli.hpo.__main__:main',
-            'clearml-debug = clearml.cli.debug.__main__:main'
+            'clearml-debug = clearml.cli.debug.__main__:main',
+            'clearml-storage = clearml.cli.storage.__main__:main',
         ],
     },
 )
